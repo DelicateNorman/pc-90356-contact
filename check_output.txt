@@ -1,0 +1,16 @@
+$ python -I -B submission/audit.py
+triangle identities: factorization, 4 orientations
+[3, 4] ratio^2 1711141/1800000 sectors 797 boxes examined 23328
+[4, 8] ratio^2 209/5625 sectors 28 boxes examined 275
+[3, 5, 7, 9] ratio^2 2884111/9000000 sectors 73 boxes examined 733
+[3, 4, 6, 9] ratio^2 936649/4500000 sectors 48 boxes examined 175
+[3, 17] ratio^2 7200000289/45000000000 sectors 22 boxes examined 64
+ratio 0.975004558 sample peak 0.977980714
+ratio 0.192757764 sample peak 0.205610203
+ratio 0.566089019 sample peak 0.620301888
+ratio 0.456228257 sample peak 0.515015536
+ratio 0.400000008 sample peak 0.400080139
+zero residue and all-positive alignment controls distinguished
+
+$ python -I -B submission/phases.py
+exact phase feasibility cases 67200
